@@ -1,0 +1,22 @@
+import express from "express";
+import dotenv from "dotenv";
+dotenv.config();
+
+import planetRouter from "./routes/planet.routes.js";
+
+const PORT = process.env.PORT;
+const HOST = process.env.ENV === "development" ? process.env.DEV_HOST : process.env.PROD_HOST;
+
+const app = express();
+
+app.use(express.json());
+app.use("/api/planets", planetRouter);
+app.get("/", (req, res) => {
+    res.json({
+        message: "Taking off soon, time to book your tickets!"
+    });
+});
+
+app.listen(PORT, HOST, () => {
+    console.log(`Server is running at http://${HOST}:${PORT}`);
+});
