@@ -3,6 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 import planetRouter from "./routes/planet.routes.js";
+import bookingRouter from "./routes/booking.routes.js";
 
 const PORT = process.env.PORT;
 const HOST = process.env.ENV === "development" ? process.env.DEV_HOST : process.env.PROD_HOST;
@@ -10,7 +11,10 @@ const HOST = process.env.ENV === "development" ? process.env.DEV_HOST : process.
 const app = express();
 
 app.use(express.json());
+
 app.use("/api/planets", planetRouter);
+app.use("/api/bookings", bookingRouter);
+
 app.get("/", (req, res) => {
     res.json({
         message: "Taking off soon, time to book your tickets!"
