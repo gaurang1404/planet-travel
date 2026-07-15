@@ -2,7 +2,7 @@
 
 A Express.js backend where users can book free tickets to planets, stars (don't ask me how) and maybe black holes too, if you fancy that.
 
-> **Disclaimer:** If you're here to judge my Node.js skills, you have successfully picked the wrong project. This project is used for a more critical project which you can find at: [Linux Web Server Deployment]([https://google.com](https://github.com/gaurang1404/linux-web-server-deployment.git)
+> **Disclaimer:** If you're here to judge my Node.js skills, you have successfully picked the wrong project. This project is used for a more critical project which you can find at: [Linux Web Server Deployment](https://github.com/gaurang1404/linux-web-server-deployment)
 
 ## Project Structure
 
