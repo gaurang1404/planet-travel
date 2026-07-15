@@ -2,7 +2,7 @@
 
 A Express.js backend where users can book free tickets to planets, stars (don't ask me how) and maybe black holes too, if you fancy that.
 
-> **Disclaimer:** If you're here to judge my Node.js skills, you have successfully picked the wrong project. This project is used for a more critical project which will be uploaded soon.
+> **Disclaimer:** If you're here to judge my Node.js skills, you have successfully picked the wrong project. This project is used for a more critical project which you can find at: [Linux Web Server Deployment]([https://google.com](https://github.com/gaurang1404/linux-web-server-deployment.git)
 
 ## Project Structure
 
@@ -133,22 +133,3 @@ npm start
 ```
 
 The server runs on **port 3000**.
-
-## Upcoming Project
-
-This application will soon become part of a larger project demonstrating how a Node.js application is deployed in a production-style Linux environment using multiple virtual machines.
-
-Topics will include:
-
-- Linux server provisioning
-- PostgreSQL on a dedicated database server
-- Nginx reverse proxy
-- systemd services
-- Firewalls
-- Networking
-- SSH
-- Git-based deployments
-- Monitoring
-- Production best practices
-
-Stay tuned.
