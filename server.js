@@ -24,3 +24,14 @@ app.get("/", (req, res) => {
 app.listen(PORT, HOST, () => {
     console.log(`Server is running at http://${HOST}:${PORT}`);
 });
+
+// sudo docker run --rm -it \
+// -v /opt/planet-travel:/app \
+// -w /app \
+// -p 3000:3000 \
+// -e PORT=3000 \
+// -e DEV_HOST=127.0.0.1
+// -e PROD_HOST=0.0.0.0
+// -e ENV=development \
+// node:22-alpine \
+// sh -c "npm install && npm start"
